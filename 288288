@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Business Website</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8f9fa;
+      color: #333;
+    }
+    header {
+      background: #0d6efd;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #0b5ed7;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      background: url('https://picsum.photos/1200/400') no-repeat center center/cover;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2em;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card h3 {
+      color: #0d6efd;
+    }
+    footer {
+      background: #212529;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Welcome to Kleenezz online</h1>
+    <p>We are dedicated to making lives easier</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+     We are a group of professionals cleaners. We will keep your home and office clean at a go🚀Nothing beat our passion like helping you keep your space neat
+    </p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Residential cleaning</h3>
+      </div>
+      <div class="card">
+        <h3>Office cleaning</h3>
+      </div>
+      <div class="card">
+        <h3>Deep cleaning</h3>
+      </div>
+    </div>
+  </section>
+  <div class="hero" style="background: linear-gradient(135deg, #0d6efd, #6610f2); height: 250px; display: flex; align-items: center; justify-content: center; text-align: center; color: white;">
+  <div>
+    <h1 style="font-size:2em; margin-bottom:10px;">Click To Book Now!</h1>
+    <a href="https://wa.me/2347011617568?text=Hello,%20I%20want%20to%20book%20your%20services" 
+       target="_blank" 
+       style="background:#25D366; color:white; padding:8px 15px; border-radius:5px; text-decoration:none;">
+      Book Us on WhatsApp
+    </a>
+  </div>
+</div>
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="dahmahek@gmail.com">dahmahek@gmail.com</a></p>
+    <p>Phone: +234 7011617568</p>
+  </section>
+  <footer>
+    <p>© 2025 Kleenezz.com All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
